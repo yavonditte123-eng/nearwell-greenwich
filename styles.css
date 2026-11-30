@@ -1005,3 +1005,30 @@ textarea:focus {
     gap: 8px;
   }
 }
+
+.nav-link {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: inherit;
+  color: inherit;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  padding: 0;
+}
+
+.nav-link:hover {
+  opacity: 1;
+}
+
+.bio-section-container {
+  width: min(1180px, calc(100% - 96px));
+  margin: auto;
+  padding: 0;
+}
+
+@media(max-width: 850px) {
+  .bio-section-container {
+    width: calc(100% - 40px);
+  }
+}
