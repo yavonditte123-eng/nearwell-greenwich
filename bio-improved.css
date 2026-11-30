@@ -90,8 +90,14 @@ p {
   padding: 60px 0;
 }
 
+.bio-hero figure {
+  order: -1;
+  flex: 1;
+}
+
 .bio-hero > div {
   flex: 1;
+  padding-top: 40px;
 }
 
 .bio-hero .intro {
